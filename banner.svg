@@ -37,6 +37,6 @@ text{font-family:"Segoe UI",Arial,sans-serif;font-weight:800;text-anchor:middle;
 <rect y="-90" width="100" height="200" rx="50" fill="url(#c)"/><rect y="-45" width="100" height="200" rx="50" fill="url(#a)"/><rect width="100" height="200" rx="50" fill="url(#d)"/><rect y="45" width="100" height="200" rx="50" fill="url(#b)"/>
 </g></g>
 <text class="t" x="500" y="355" font-size="86" stroke="#141414" stroke-width="8" paint-order="stroke">Fundamental Booster</text>
-<text x="500" y="405" font-size="24" style="font-weight:400">Excel and data analysis practice, one cell at a time</text>
+<text x="500" y="405" font-size="24" style="font-weight:400">Spreadsheet and data analysis practice, one cell at a time</text>
 </g>
 </svg>
