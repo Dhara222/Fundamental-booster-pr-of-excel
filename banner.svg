@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 440">
+<style>
+.f{animation:f 3s ease-in-out infinite alternate}
+@keyframes f{to{transform:translateY(22px)}}
+text{font-family:"Segoe UI",Arial,sans-serif;font-weight:800;text-anchor:middle;fill:#FFF1CC}
+.t{animation:t 1.2s ease-out both}
+@keyframes t{from{opacity:0;transform:translateY(35px)}}
+</style>
+<defs>
+<linearGradient id="a" x2="0" y2="1"><stop stop-color="#FF2BC2"/><stop offset="1" stop-color="#FF9F2E"/></linearGradient>
+<linearGradient id="b" x2="0" y2="1"><stop stop-color="#7A2CFF"/><stop offset="1" stop-color="#FF3B6B"/></linearGradient>
+<linearGradient id="c" x2="0" y2="1"><stop stop-color="#2F5BFF"/><stop offset="1" stop-color="#22D9A0"/></linearGradient>
+<linearGradient id="d" x2="0" y2="1"><stop stop-color="#FF4B2B"/><stop offset="1" stop-color="#FFE23F"/></linearGradient>
+<clipPath id="k"><rect width="1000" height="440" rx="20"/></clipPath>
+</defs>
+<g clip-path="url(#k)">
+<rect width="1000" height="440" fill="#141414"/>
+<g transform="translate(102 0)"><g class="f">
+<rect y="-90" width="100" height="200" rx="50" fill="url(#a)"/><rect y="-45" width="100" height="200" rx="50" fill="url(#b)"/><rect width="100" height="200" rx="50" fill="url(#c)"/><rect y="45" width="100" height="200" rx="50" fill="url(#a)"/>
+</g></g>
+<g transform="translate(218 55)"><g class="f" style="animation-delay:-1s">
+<rect y="-150" width="100" height="200" rx="50" fill="url(#b)"/><rect y="-90" width="100" height="200" rx="50" fill="url(#c)"/><rect y="-45" width="100" height="200" rx="50" fill="url(#d)"/><rect width="100" height="200" rx="50" fill="url(#b)"/><rect y="45" width="100" height="200" rx="50" fill="url(#a)"/>
+</g></g>
+<g transform="translate(334 15)"><g class="f" style="animation-delay:-2s">
+<rect y="-90" width="100" height="200" rx="50" fill="url(#d)"/><rect y="-45" width="100" height="200" rx="50" fill="url(#a)"/><rect width="100" height="200" rx="50" fill="url(#b)"/><rect y="45" width="100" height="200" rx="50" fill="url(#c)"/>
+</g></g>
+<g transform="translate(450 70)"><g class="f" style="animation-delay:-3s">
+<rect y="-150" width="100" height="200" rx="50" fill="url(#c)"/><rect y="-90" width="100" height="200" rx="50" fill="url(#a)"/><rect y="-45" width="100" height="200" rx="50" fill="url(#b)"/><rect width="100" height="200" rx="50" fill="url(#a)"/><rect y="45" width="100" height="200" rx="50" fill="url(#d)"/>
+</g></g>
+<g transform="translate(566 25)"><g class="f" style="animation-delay:-4s">
+<rect y="-90" width="100" height="200" rx="50" fill="url(#b)"/><rect y="-45" width="100" height="200" rx="50" fill="url(#d)"/><rect width="100" height="200" rx="50" fill="url(#a)"/><rect y="45" width="100" height="200" rx="50" fill="url(#b)"/>
+</g></g>
+<g transform="translate(682 60)"><g class="f" style="animation-delay:-5s">
+<rect y="-150" width="100" height="200" rx="50" fill="url(#a)"/><rect y="-90" width="100" height="200" rx="50" fill="url(#b)"/><rect y="-45" width="100" height="200" rx="50" fill="url(#c)"/><rect width="100" height="200" rx="50" fill="url(#d)"/><rect y="45" width="100" height="200" rx="50" fill="url(#c)"/>
+</g></g>
+<g transform="translate(798 5)"><g class="f" style="animation-delay:-1.5s">
+<rect y="-90" width="100" height="200" rx="50" fill="url(#c)"/><rect y="-45" width="100" height="200" rx="50" fill="url(#a)"/><rect width="100" height="200" rx="50" fill="url(#d)"/><rect y="45" width="100" height="200" rx="50" fill="url(#b)"/>
+</g></g>
+<text class="t" x="500" y="355" font-size="86" stroke="#141414" stroke-width="8" paint-order="stroke">Fundamental Booster</text>
+<text x="500" y="405" font-size="24" style="font-weight:400">Excel and data analysis practice, one cell at a time</text>
+</g>
+</svg>
