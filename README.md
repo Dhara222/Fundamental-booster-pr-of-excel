@@ -169,6 +169,10 @@ flowchart TD
 
 ## 🎥 Project Explanation Video
 
+
+(https://github.com/user-attachments/assets/f2950d1f-94d0-4a7f-8c0a-eb4952770620)
+
+
 ---
 
 ## 🎯 What I Learned
